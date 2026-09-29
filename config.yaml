@@ -1,10 +1,12 @@
-# Keywords for LLM filtering of relevant papers
+# Each interest is matched independently; keep broad topics scoped to malware.
 keywords:
-  - "Adversarial Attacks"
-  - "Malware"
-  - "Antivirus"
-  - "Large Language Models"
-  - "Code Generation"
+  - "Malware detection and classification"
+  - "Static and dynamic malware analysis"
+  - "Antivirus and endpoint malware detection"
+  - "Malware evasion and adversarial attacks against malware detectors"
+  - "Large language models for malware detection and analysis"
+  - "Security and robustness of LLM-based malware analyzers"
+  - "LLM-generated malware and malicious code detection"
 
 arxiv:
   categories:
